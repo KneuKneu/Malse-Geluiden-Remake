@@ -436,10 +436,26 @@ fun AboutScreen(
         ) {
             Column(modifier = Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                 Text("Changelog", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
+                Text("v3.0.2 — In-app update test & Changelog", fontWeight = FontWeight.SemiBold)
+                Text(
+                    text = "• Changelog uitgebreid met volledige versiegeschiedenis\n" +
+                        "• In-app update-test release via GitHub Releases",
+                    style = MaterialTheme.typography.bodySmall,
+                )
+                HorizontalDivider(modifier = Modifier.padding(vertical = 4.dp))
+                Text("v3.0.1 — WhatsApp padding, Thema & Auto Inklappen", fontWeight = FontWeight.SemiBold)
+                Text(
+                    text = "• 0.5s padding toegevoegd aan alle 520 geluiden zodat WhatsApp niets afkapt\n" +
+                        "• Thema-keuze toegevoegd (Licht / Donker / Systeem, standaard Licht)\n" +
+                        "• Auto Inklappen gerepareerd (accordion-modus)\n" +
+                        "• Gekoppeld aan KneuKneu/Malse-Geluiden-Remake",
+                    style = MaterialTheme.typography.bodySmall,
+                )
+                HorizontalDivider(modifier = Modifier.padding(vertical = 4.dp))
                 Text("v3.0.0 — Volledige herbouw (Kotlin + Jetpack Compose)", fontWeight = FontWeight.SemiBold)
                 Text(
                     text = "• Alle 520 originele Kud & Lekker Spelen geluiden gecomprimeerd en genormaliseerd (AAC .m4a)\n" +
-                        "• Modern Material 3 ontwerp met donkere modus, swipen, favorieten en bulk-selectie\n" +
+                        "• Modern Material 3 ontwerp met swipen, favorieten en bulk-selectie\n" +
                         "• Delen, opslaan (MediaStore) en ringtone/notificatie compatibel met Android 14/15+\n" +
                         "• Remote geluidspakketten met delta-sync (voeg geluiden toe zonder app-update)\n" +
                         "• In-app APK updater met meldingen (sideload-build) & Play Store-build ondersteuning\n" +

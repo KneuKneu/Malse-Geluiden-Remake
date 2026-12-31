@@ -1,8 +1,8 @@
 {
-  "versionCode": 301,
-  "versionName": "3.0.1",
+  "versionCode": 302,
+  "versionName": "3.0.2",
   "releaseDate": "2026-12-31",
-  "apkUrl": "https://github.com/KneuKneu/Malse-Geluiden-Remake/releases/download/v3.0.1/malse-geluiden-sideload-release.apk",
-  "changelog": "• 0.5s padding toegevoegd aan alle geluiden zodat WhatsApp het einde niet meer afkapt\n• Thema-keuze toegevoegd (Licht / Donker / Systeem, standaard Licht)\n• Auto Inklappen gerepareerd (accordion-modus)\n• Gekoppeld aan KneuKneu/Malse-Geluiden-Remake",
+  "apkUrl": "https://github.com/KneuKneu/Malse-Geluiden-Remake/releases/download/v3.0.2/malse-geluiden-sideload-release.apk",
+  "changelog": "• Changelog uitgebreid met volledige versiegeschiedenis\n• Eerste in-app update-test via GitHub Releases",
   "mandatory": false
 }
