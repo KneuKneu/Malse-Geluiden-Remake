@@ -49,9 +49,9 @@ android {
             val keystoreFile = file("release.keystore")
             if (keystoreFile.exists()) {
                 storeFile = keystoreFile
-                storePassword = System.getenv("KEYSTORE_PASSWORD") ?: ""
-                keyAlias = System.getenv("KEY_ALIAS") ?: ""
-                keyPassword = System.getenv("KEY_PASSWORD") ?: ""
+                storePassword = (System.getenv("KEYSTORE_PASSWORD") ?: "").trim()
+                keyAlias = (System.getenv("KEY_ALIAS") ?: "").trim()
+                keyPassword = (System.getenv("KEY_PASSWORD") ?: "").trim()
             }
         }
     }
